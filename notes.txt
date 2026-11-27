@@ -1,1 +1,2 @@
 ılk not
+feature notu 
